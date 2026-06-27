@@ -1,0 +1,3514 @@
+{
+  "entity_type": "playlist_schema",
+  "id": "96def62e-5beb-4a56-b269-01e5c22538fc",
+  "name": "ARメガネのまち、鯖江",
+  "playlist_clips": [
+    {
+      "clip": {
+        "status": "complete",
+        "title": "サバエのARメガネ",
+        "play_count": 1,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "df979b9a-466a-4c80-8f04-181bc5622ddf",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/df979b9a-466a-4c80-8f04-181bc5622ddf.mp3",
+        "image_url": "image/image_df979b9a-466a-4c80-8f04-181bc5622ddf.jpeg",
+        "image_large_url": "image_large/image_large_df979b9a-466a-4c80-8f04-181bc5622ddf.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Dub techno with deep sub pulses and swung off-beat chords, a steady four-on-the-floor foundation, and long delay tails that bloom across the bar; verse-like sections stay skeletal with filtered kicks and a hollow rim pattern, then the arrangement opens with thicker chords and a wider bass wash, finally stripping back to misty echoes in the close. Breathy vocal-chop textures, tape-echo throws, reversed swells, and soft vinyl crackle transitions. Dark, spacious, and hypnotic, with a glossy low-end and fogged-out mids., dub techno",
+          "prompt": "[Instrumental]",
+          "gpt_description_prompt": "ARメガネのまちサバエ,Dub Techno",
+          "type": "gen",
+          "duration": 206,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "task": "",
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-26T09:21:19.799Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "dub techno, dark hypnotic electronic, dub techno (deep sub, dub effects)",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 0,
+      "created_at": "2026-06-26T09:53:55.675Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ARメガネのまち",
+        "play_count": 1,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "bbb470e5-89f9-43a5-b58f-7ee2fc721903",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/bbb470e5-89f9-43a5-b58f-7ee2fc721903.mp3",
+        "image_url": "image/image_bbb470e5-89f9-43a5-b58f-7ee2fc721903.jpeg",
+        "image_large_url": "image_large/image_large_bbb470e5-89f9-43a5-b58f-7ee2fc721903.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Organic house with a warm 120 BPM four-on-the-floor pulse, swung shakers, hand percussion, and plucky muted-guitar chords; verse stays lean with bass, conga ghosts, and a soft vocal lead, pre-chorus opens with filtered pads and rising marimba, chorus blooms into a catchy chant with stacked harmonies. Breathy close-mic vocals, occasional whispered doubles, reverse cymbal lifts, and tiny bell fills between phrases. Bright, earthy, and glossy in the mix.",
+          "prompt": "[Verse 1]\\n朝の工房\\nレンズに光る手\\n駅前の風\\n磨いた指先\\n\\n机の上には\\n図面と茶の香り\\n一歩ふみだすたび\\n未来が近づく\\n\\n[Pre-Chorus]\\n見えないものまで\\nちゃんと見たいよ\\nここで生まれる\\n新しい合図\\n\\n[Chorus]\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\n今を映して\\n明日へつなげる\\n\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\n君のまなざしで\\n世界が変わる\\n\\n[Verse 2]\\n手のひらサイズの\\n希望をかけて\\n子どもの夢も\\n大人の誇りも\\n\\n細いフレームに\\n刻むリズム\\n何度も直して\\nまた笑うひと\\n\\n[Pre-Chorus]\\n遠くの景色も\\nすぐそばみたいに\\nこの街の鼓動\\n重ねていこう\\n\\n[Chorus]\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\n今を映して\\n明日へつなげる\\n\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\n君のまなざしで\\n世界が変わる\\n\\n[Bridge]\\n小さな町の\\n大きなまなざし\\n誰かの毎日を\\nそっと照らして\\n\\n[Final Chorus]\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\n今を映して\\n明日へつなげる\\n\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\n君のまなざしで\\n世界が変わる",
+          "gpt_description_prompt": "ARメガネのまちサバエ,organic house",
+          "type": "gen",
+          "duration": 244.68,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "task": "",
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-26T09:03:28.698Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "organic house, deep house, disco house",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 1,
+      "created_at": "2026-06-26T09:53:55.675Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ARメガネのまち",
+        "play_count": 1,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "4dc334c5-2601-4505-988f-324b7213fc63",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/4dc334c5-2601-4505-988f-324b7213fc63.mp3",
+        "image_url": "image/image_4dc334c5-2601-4505-988f-324b7213fc63.jpeg",
+        "image_large_url": "image_large/image_large_4dc334c5-2601-4505-988f-324b7213fc63.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Organic house with a warm 120 BPM four-on-the-floor pulse, swung shakers, hand percussion, and plucky muted-guitar chords; verse stays lean with bass, conga ghosts, and a soft vocal lead, pre-chorus opens with filtered pads and rising marimba, chorus blooms into a catchy chant with stacked harmonies. Breathy close-mic vocals, occasional whispered doubles, reverse cymbal lifts, and tiny bell fills between phrases. Bright, earthy, and glossy in the mix.",
+          "prompt": "[Verse 1]\\n朝の工房\\nレンズに光る手\\n駅前の風\\n磨いた指先\\n\\n机の上には\\n図面と茶の香り\\n一歩ふみだすたび\\n未来が近づく\\n\\n[Pre-Chorus]\\n見えないものまで\\nちゃんと見たいよ\\nここで生まれる\\n新しい合図\\n\\n[Chorus]\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\n今を映して\\n明日へつなげる\\n\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\n君のまなざしで\\n世界が変わる\\n\\n[Verse 2]\\n手のひらサイズの\\n希望をかけて\\n子どもの夢も\\n大人の誇りも\\n\\n細いフレームに\\n刻むリズム\\n何度も直して\\nまた笑うひと\\n\\n[Pre-Chorus]\\n遠くの景色も\\nすぐそばみたいに\\nこの街の鼓動\\n重ねていこう\\n\\n[Chorus]\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\n今を映して\\n明日へつなげる\\n\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\n君のまなざしで\\n世界が変わる\\n\\n[Bridge]\\n小さな町の\\n大きなまなざし\\n誰かの毎日を\\nそっと照らして\\n\\n[Final Chorus]\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\n今を映して\\n明日へつなげる\\n\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\n君のまなざしで\\n世界が変わる",
+          "gpt_description_prompt": "ARメガネのまちサバエ,organic house",
+          "type": "gen",
+          "duration": 239.2,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "task": "",
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-26T09:03:28.698Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "organic house, deep house, disco house",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 2,
+      "created_at": "2026-06-26T09:53:55.675Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "サバエARメガネ",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "0ff6799d-a788-4399-892e-c98db6143ebc",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/0ff6799d-a788-4399-892e-c98db6143ebc.mp3",
+        "image_url": "image/image_0ff6799d-a788-4399-892e-c98db6143ebc.jpeg",
+        "image_large_url": "image_large/image_large_0ff6799d-a788-4399-892e-c98db6143ebc.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Organic techno with a 124 BPM hypnotic four-on-the-floor, shuffled hats, and earthy hand percussion; verse sections feel minimal and mechanical, pre-builds add filtered synth plucks and coded blips, chorus opens into a warmer bass pulse and glassy arps. Faint vocal chops are treated like textures, with reverse swells, circuit-pop risers, and tiny click fills between phrases. Bright, detailed, and tactile with a clean club-ready low end., techno",
+          "prompt": "[Instrumental]",
+          "gpt_description_prompt": "ARメガネのまちサバエ,organic techno",
+          "type": "gen",
+          "duration": 214.92,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "task": "",
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-26T09:04:07.474Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "techno, minimal electronic, circuit-pop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 3,
+      "created_at": "2026-06-26T09:53:55.675Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "サバエARメガネ",
+        "play_count": 1,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "d4849577-d2cf-47fa-a8ff-74c2fd6c3cf6",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/d4849577-d2cf-47fa-a8ff-74c2fd6c3cf6.mp3",
+        "image_url": "image/image_d4849577-d2cf-47fa-a8ff-74c2fd6c3cf6.jpeg",
+        "image_large_url": "image_large/image_large_d4849577-d2cf-47fa-a8ff-74c2fd6c3cf6.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Organic techno with a 124 BPM hypnotic four-on-the-floor, shuffled hats, and earthy hand percussion; verse sections feel minimal and mechanical, pre-builds add filtered synth plucks and coded blips, chorus opens into a warmer bass pulse and glassy arps. Faint vocal chops are treated like textures, with reverse swells, circuit-pop risers, and tiny click fills between phrases. Bright, detailed, and tactile with a clean club-ready low end., techno",
+          "prompt": "[Instrumental]",
+          "gpt_description_prompt": "ARメガネのまちサバエ,organic techno",
+          "type": "gen",
+          "duration": 216.56,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "task": "",
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-26T09:04:07.474Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "techno, minimal electronic, circuit-pop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 4,
+      "created_at": "2026-06-26T09:53:55.675Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ARメガネのまちサバエ",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "eb85aa17-a737-49dc-864f-bc236fb15f61",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/eb85aa17-a737-49dc-864f-bc236fb15f61.mp3",
+        "image_url": "image/image_eb85aa17-a737-49dc-864f-bc236fb15f61.jpeg",
+        "image_large_url": "image_large/image_large_eb85aa17-a737-49dc-864f-bc236fb15f61.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Slow techno with a steady four-on-the-floor pulse, rubbery sub-bass, clipped hi-hats, and patient arpeggiated synths; verse glides in sparse and dry, pre-chorus opens with filtered pads and rising noise, chorus locks into a wider groove with layered vocal doubles on the anchor phrase. Add reversed swells into each section turn, tiny glassy clicks and delay throws on key words, and a final lift with brighter chords. Intimate close-mic vocal, cool and hypnotic, glossy but restrained mix., slow, techno",
+          "prompt": "[Verse 1]\\n朝のホームに\\n影がすべってく\\n画面の向こう\\n君が手を振る\\n\\n角をまがれば\\n知ってる顔の\\n知らない景色\\n少しだけ笑う\\n\\n[Pre-Chorus]\\nレンズの中で\\n街が重なる\\nいつもの店も\\n未来になる\\n\\n[Chorus]\\nARメガネのまちサバエ\\n見えない地図をたどる\\nARメガネのまちサバエ\\n君の名前が光る\\nARメガネのまちサバエ\\n近くて遠いまま\\nARメガネのまちサバエ\\n今日を重ねていく\\n\\n[Verse 2]\\n商店街では\\nベルが鳴ってる\\n古い看板が\\n少しだけ踊る\\n\\n帰り道には\\n白い息だけ\\nポケットの中で\\n合図を待ってる\\n\\n[Pre-Chorus]\\n小さな窓に\\n夜が宿る\\nため息さえも\\n飾りになる\\n\\n[Chorus]\\nARメガネのまちサバエ\\n見えない地図をたどる\\nARメガネのまちサバエ\\n君の名前が光る\\nARメガネのまちサバエ\\n近くて遠いまま\\nARメガネのまちサバエ\\n今日を重ねていく\\n\\n[Bridge]\\nぼくの視界に\\n君が残る\\n消えそうなのに\\n消えない温度\\n\\nひとつの街を\\nふたりで歩く\\nまだ知らない\\n明日へつづく\\n\\n[Final Chorus]\\nARメガネのまちサバエ\\n見えない地図をたどる\\nARメガネのまちサバエ\\n君の名前が光る\\nARメガネのまちサバエ\\n近くて遠いまま\\nARメガネのまちサバエ\\n今日を重ねていく",
+          "gpt_description_prompt": "ARメガネのまちサバエ,slow techno",
+          "type": "gen",
+          "duration": 248.2,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "task": "",
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-26T09:04:21.547Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "techno, minimal techno, hypnotic electronic",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 5,
+      "created_at": "2026-06-26T09:53:55.675Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ARメガネのまちサバエ",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "f18f9ff0-40d0-4de6-9d80-0f34f6185e17",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/f18f9ff0-40d0-4de6-9d80-0f34f6185e17.mp3",
+        "image_url": "image/image_f18f9ff0-40d0-4de6-9d80-0f34f6185e17.jpeg",
+        "image_large_url": "image_large/image_large_f18f9ff0-40d0-4de6-9d80-0f34f6185e17.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Slow techno with a steady four-on-the-floor pulse, rubbery sub-bass, clipped hi-hats, and patient arpeggiated synths; verse glides in sparse and dry, pre-chorus opens with filtered pads and rising noise, chorus locks into a wider groove with layered vocal doubles on the anchor phrase. Add reversed swells into each section turn, tiny glassy clicks and delay throws on key words, and a final lift with brighter chords. Intimate close-mic vocal, cool and hypnotic, glossy but restrained mix., slow, techno",
+          "prompt": "[Verse 1]\\n朝のホームに\\n影がすべってく\\n画面の向こう\\n君が手を振る\\n\\n角をまがれば\\n知ってる顔の\\n知らない景色\\n少しだけ笑う\\n\\n[Pre-Chorus]\\nレンズの中で\\n街が重なる\\nいつもの店も\\n未来になる\\n\\n[Chorus]\\nARメガネのまちサバエ\\n見えない地図をたどる\\nARメガネのまちサバエ\\n君の名前が光る\\nARメガネのまちサバエ\\n近くて遠いまま\\nARメガネのまちサバエ\\n今日を重ねていく\\n\\n[Verse 2]\\n商店街では\\nベルが鳴ってる\\n古い看板が\\n少しだけ踊る\\n\\n帰り道には\\n白い息だけ\\nポケットの中で\\n合図を待ってる\\n\\n[Pre-Chorus]\\n小さな窓に\\n夜が宿る\\nため息さえも\\n飾りになる\\n\\n[Chorus]\\nARメガネのまちサバエ\\n見えない地図をたどる\\nARメガネのまちサバエ\\n君の名前が光る\\nARメガネのまちサバエ\\n近くて遠いまま\\nARメガネのまちサバエ\\n今日を重ねていく\\n\\n[Bridge]\\nぼくの視界に\\n君が残る\\n消えそうなのに\\n消えない温度\\n\\nひとつの街を\\nふたりで歩く\\nまだ知らない\\n明日へつづく\\n\\n[Final Chorus]\\nARメガネのまちサバエ\\n見えない地図をたどる\\nARメガネのまちサバエ\\n君の名前が光る\\nARメガネのまちサバエ\\n近くて遠いまま\\nARメガネのまちサバエ\\n今日を重ねていく",
+          "gpt_description_prompt": "ARメガネのまちサバエ,slow techno",
+          "type": "gen",
+          "duration": 249.64,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "task": "",
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-26T09:04:21.547Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "techno, minimal techno, hypnotic electronic",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 6,
+      "created_at": "2026-06-26T09:53:55.675Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ARメガネのまち",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "2d332de0-3686-49b4-a97a-1d448bc52339",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/2d332de0-3686-49b4-a97a-1d448bc52339.mp3",
+        "image_url": "image/image_2d332de0-3686-49b4-a97a-1d448bc52339.jpeg",
+        "image_large_url": "image_large/image_large_2d332de0-3686-49b4-a97a-1d448bc52339.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Electronica with brisk syncopated kick patterns and glossy arpeggiated synths; verse texture leans on tight glitch clicks and a plucky AR-bell motif, pre-drop filters thin to a pulse and handclap ticks, then the drop opens into wide chord stabs and a rubbery bass lead. Add reverse swells, pixel-like chirps, and short delay tails between phrases. Bright, polished, futuristic mix with crisp highs and clean low-end punch., electronica",
+          "prompt": "[Instrumental]",
+          "gpt_description_prompt": "ARメガネのまちサバエ, Electronica",
+          "type": "gen",
+          "duration": 146.48,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "task": "",
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-26T09:06:03.923Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "electronica, glitch, future bass",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 7,
+      "created_at": "2026-06-26T09:53:55.675Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ARメガネのまち",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "01d4c53f-75a0-4bce-a4ba-c247859bd975",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/01d4c53f-75a0-4bce-a4ba-c247859bd975.mp3",
+        "image_url": "image/image_01d4c53f-75a0-4bce-a4ba-c247859bd975.jpeg",
+        "image_large_url": "image_large/image_large_01d4c53f-75a0-4bce-a4ba-c247859bd975.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Electronica with brisk syncopated kick patterns and glossy arpeggiated synths; verse texture leans on tight glitch clicks and a plucky AR-bell motif, pre-drop filters thin to a pulse and handclap ticks, then the drop opens into wide chord stabs and a rubbery bass lead. Add reverse swells, pixel-like chirps, and short delay tails between phrases. Bright, polished, futuristic mix with crisp highs and clean low-end punch., electronica",
+          "prompt": "[Instrumental]",
+          "gpt_description_prompt": "ARメガネのまちサバエ, Electronica",
+          "type": "gen",
+          "duration": 164.2,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "task": "",
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-26T09:06:03.923Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "electronica, glitch, future bass",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 8,
+      "created_at": "2026-06-26T09:53:55.675Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ARメガネのまちサバエ",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "9e2b8511-52db-4aaf-b037-8cfa9e363ed2",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/9e2b8511-52db-4aaf-b037-8cfa9e363ed2.mp3",
+        "image_url": "image/image_9e2b8511-52db-4aaf-b037-8cfa9e363ed2.jpeg",
+        "image_large_url": "image_large/image_large_9e2b8511-52db-4aaf-b037-8cfa9e363ed2.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Minimal Techno with a tight four-on-the-floor pulse, clipped kick and dry hi-hat grid; verse rides a skeletal bass pulse and one repeating synth tick, pre-chorus opens with filtered noise and a rising arp, chorus lands on a blunt chant with stacked unison doubles and short delay throws on the title phrase. Add reversed swells, screen-click foley, and tiny glitch blips between lines. Clean, punchy, futuristic mix with a cold glossy edge., minimal techno",
+          "prompt": "[Verse 1]\\n朝の駅前\\nガラスに反射\\n顔の横で\\n未来が点く\\n\\n一歩ごとに\\n地図が重なる\\n見えない情報\\n指先で触る\\n\\n[Pre-Chorus]\\nねえ、近づいて\\n輪郭が変わる\\nまちの名前が\\n少し光る\\n\\n[Chorus]\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\n見える景色が\\nひとつ増える\\n\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\n手をのばしたら\\n明日につながる\\n\\n[Verse 2]\\n商店街の\\n角をまがれば\\n表示の中に\\n知った顔\\n\\n橋の向こうの\\n風の温度も\\n小さな文字で\\nすぐにわかる\\n\\n[Pre-Chorus]\\nねえ、目を上げて\\n世界が変わる\\nまちの鼓動が\\n近くなる\\n\\n[Chorus]\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\n見える景色が\\nひとつ増える\\n\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\n手をのばしたら\\n明日につながる\\n\\n[Bridge]\\n鏡みたいな\\n夕方の窓\\nまだ知らない\\n道が開く\\n\\n静かなまま\\n近未来\\nまちの輪郭が\\nずっと鳴る\\n\\n[Chorus]\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\n見える景色が\\nひとつ増える\\n\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\n手をのばしたら\\n明日につながる",
+          "gpt_description_prompt": "ARメガネのまちサバエ,Minimal Techno",
+          "type": "gen",
+          "duration": 219.6,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "task": "",
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-26T09:07:25.345Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "minimal techno",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 9,
+      "created_at": "2026-06-26T09:53:55.675Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ARメガネのまちサバエ",
+        "play_count": 1,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "4db36c44-f43a-4962-b7de-e35e143fec7d",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/4db36c44-f43a-4962-b7de-e35e143fec7d.mp3",
+        "image_url": "image/image_4db36c44-f43a-4962-b7de-e35e143fec7d.jpeg",
+        "image_large_url": "image_large/image_large_4db36c44-f43a-4962-b7de-e35e143fec7d.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Minimal Techno with a tight four-on-the-floor pulse, clipped kick and dry hi-hat grid; verse rides a skeletal bass pulse and one repeating synth tick, pre-chorus opens with filtered noise and a rising arp, chorus lands on a blunt chant with stacked unison doubles and short delay throws on the title phrase. Add reversed swells, screen-click foley, and tiny glitch blips between lines. Clean, punchy, futuristic mix with a cold glossy edge., minimal techno",
+          "prompt": "[Verse 1]\\n朝の駅前\\nガラスに反射\\n顔の横で\\n未来が点く\\n\\n一歩ごとに\\n地図が重なる\\n見えない情報\\n指先で触る\\n\\n[Pre-Chorus]\\nねえ、近づいて\\n輪郭が変わる\\nまちの名前が\\n少し光る\\n\\n[Chorus]\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\n見える景色が\\nひとつ増える\\n\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\n手をのばしたら\\n明日につながる\\n\\n[Verse 2]\\n商店街の\\n角をまがれば\\n表示の中に\\n知った顔\\n\\n橋の向こうの\\n風の温度も\\n小さな文字で\\nすぐにわかる\\n\\n[Pre-Chorus]\\nねえ、目を上げて\\n世界が変わる\\nまちの鼓動が\\n近くなる\\n\\n[Chorus]\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\n見える景色が\\nひとつ増える\\n\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\n手をのばしたら\\n明日につながる\\n\\n[Bridge]\\n鏡みたいな\\n夕方の窓\\nまだ知らない\\n道が開く\\n\\n静かなまま\\n近未来\\nまちの輪郭が\\nずっと鳴る\\n\\n[Chorus]\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\n見える景色が\\nひとつ増える\\n\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\n手をのばしたら\\n明日につながる",
+          "gpt_description_prompt": "ARメガネのまちサバエ,Minimal Techno",
+          "type": "gen",
+          "duration": 219.56,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "task": "",
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-26T09:07:25.346Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "minimal techno",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 10,
+      "created_at": "2026-06-26T09:53:55.675Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ARメガネのまち",
+        "play_count": 1,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "dbb06f50-c41c-43aa-8c5f-43cfa96a944e",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/dbb06f50-c41c-43aa-8c5f-43cfa96a944e.mp3",
+        "image_url": "image/image_dbb06f50-c41c-43aa-8c5f-43cfa96a944e.jpeg",
+        "image_large_url": "image_large/image_large_dbb06f50-c41c-43aa-8c5f-43cfa96a944e.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Ambient drone soundscape with slow-evolving soft synth pads, glassy arpeggios, and gentle pulse textures; intro opens on distant room tone and refracted chimes, middle section blooms with filtered bell swells and airy harmonic layers, final pass thins to a warm suspended pad and faint field-tone accents. Intimate close-mic feel turned wide and cinematic, polished and floating., ambient",
+          "prompt": "[Instrumental]",
+          "gpt_description_prompt": "ARメガネのまちサバエ,Ambient",
+          "type": "gen",
+          "duration": 173.32,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "task": "",
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-26T09:07:53.565Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "ambient, drone, cinematic",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 11,
+      "created_at": "2026-06-26T09:53:55.675Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ARメガネのまち",
+        "play_count": 1,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "be379353-679e-4b5d-ac2e-7cdc27b6168a",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/be379353-679e-4b5d-ac2e-7cdc27b6168a.mp3",
+        "image_url": "image/image_be379353-679e-4b5d-ac2e-7cdc27b6168a.jpeg",
+        "image_large_url": "image_large/image_large_be379353-679e-4b5d-ac2e-7cdc27b6168a.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Ambient drone soundscape with slow-evolving soft synth pads, glassy arpeggios, and gentle pulse textures; intro opens on distant room tone and refracted chimes, middle section blooms with filtered bell swells and airy harmonic layers, final pass thins to a warm suspended pad and faint field-tone accents. Intimate close-mic feel turned wide and cinematic, polished and floating., ambient",
+          "prompt": "[Instrumental]",
+          "gpt_description_prompt": "ARメガネのまちサバエ,Ambient",
+          "type": "gen",
+          "duration": 173.12,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "task": "",
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-26T09:07:53.565Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "ambient, drone, cinematic",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 12,
+      "created_at": "2026-06-26T09:53:55.675Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "サバエのARメガネ",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "d8896a99-c2cd-4fc6-acf1-570a2fadff6f",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/d8896a99-c2cd-4fc6-acf1-570a2fadff6f.mp3",
+        "image_url": "image/image_d8896a99-c2cd-4fc6-acf1-570a2fadff6f.jpeg",
+        "image_large_url": "image_large/image_large_d8896a99-c2cd-4fc6-acf1-570a2fadff6f.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Microhouse with crisp swung micro-percussion, tight clipped kick patterns, rubbery sub pulses, and a looping glasses-click motif; verse-like sections stay sparse with tiny filter nips and glassy ping details, then a mid-track lift adds shuffled hats and warm chord dust before dropping back to minimal swing. Breathable close mix, clean and hypnotic, with subtle ear-candy swells and reverse blips between phrases., microhouse",
+          "prompt": "[Instrumental]",
+          "gpt_description_prompt": "ARメガネのまちサバエ,Microhouse",
+          "type": "gen",
+          "duration": 182.32,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "task": "",
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-26T09:10:59.274Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "microhouse, tech house, minimal electronic",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 13,
+      "created_at": "2026-06-26T09:53:55.675Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "サバエのARメガネ",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "91275f48-2569-403d-8b05-e7de7266c869",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/91275f48-2569-403d-8b05-e7de7266c869.mp3",
+        "image_url": "image/image_91275f48-2569-403d-8b05-e7de7266c869.jpeg",
+        "image_large_url": "image_large/image_large_91275f48-2569-403d-8b05-e7de7266c869.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Microhouse with crisp swung micro-percussion, tight clipped kick patterns, rubbery sub pulses, and a looping glasses-click motif; verse-like sections stay sparse with tiny filter nips and glassy ping details, then a mid-track lift adds shuffled hats and warm chord dust before dropping back to minimal swing. Breathable close mix, clean and hypnotic, with subtle ear-candy swells and reverse blips between phrases., microhouse",
+          "prompt": "[Instrumental]",
+          "gpt_description_prompt": "ARメガネのまちサバエ,Microhouse",
+          "type": "gen",
+          "duration": 158.6,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "task": "",
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-26T09:10:59.275Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "microhouse, tech house, minimal electronic",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 14,
+      "created_at": "2026-06-26T09:53:55.675Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ARメガネのまち",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "49b71bec-c812-4d85-8d36-d7c0e6f72616",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/49b71bec-c812-4d85-8d36-d7c0e6f72616.mp3",
+        "image_url": "image/image_49b71bec-c812-4d85-8d36-d7c0e6f72616.jpeg",
+        "image_large_url": "image_large/image_large_49b71bec-c812-4d85-8d36-d7c0e6f72616.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Melodic Techno with driving four-on-the-floor kick, rolling offbeat bass, and arpeggiated synths that bloom over a steady pulse; verse rides tight muted drums and a glassy motif, pre-chorus strips to kick, pulse, and rising filter sweeps, chorus opens with wide supersaw chords and a chantable vocal hook. Layered female vocal doubles, airy octave harmonies, delay throws on the title phrase, reverse swells into each drop, crisp sidechain pumps, and a bright cinematic mix with club pressure., techno",
+          "prompt": "[Verse 1]\\n朝の商店街\\nレンズ越しの海\\nかけた瞬間\\n世界が近い\\n\\n信号待ちでも\\n未来をのぞく\\nあなたの目元に\\n光が宿る\\n\\n[Pre-Chorus]\\nねえ、もっと見せて\\nまだ知らない景色\\n輪郭がほどけて\\n心まで揺れる\\n\\n[Chorus]\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\nまばたきの先で\\n夢が重なる\\n\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\nこの手の中まで\\n明日が来る\\n\\n[Verse 2]\\n駅前の風に\\n透明な地図\\n曲がり角ごとに\\n物語がある\\n\\n君が笑うたび\\n街がきらめく\\n見慣れた通りも\\n少し違って見える\\n\\n[Pre-Chorus]\\nねえ、もっと寄って\\nその先を見たい\\n静かな鼓動が\\n合図みたいに鳴る\\n\\n[Chorus]\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\nまばたきの先で\\n夢が重なる\\n\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\nこの手の中まで\\n明日が来る\\n\\n[Bridge]\\n夜のアーケード\\n星みたいに滲む\\nひとつの視線が\\n街を変えていく\\n\\n[Chorus]\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\nまばたきの先で\\n夢が重なる\\n\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\nこの手の中まで\\n明日が来る",
+          "gpt_description_prompt": "ARメガネのまちサバエ,Melodic Techno",
+          "type": "gen",
+          "duration": 268.36,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "task": "",
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-26T09:12:08.005Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "techno, melodic techno, dance/electronic (four-on-the-floor)",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 15,
+      "created_at": "2026-06-26T09:53:55.675Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ARメガネのまち",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "33fe782b-641b-48be-91cc-53017fe68d15",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/33fe782b-641b-48be-91cc-53017fe68d15.mp3",
+        "image_url": "image/image_33fe782b-641b-48be-91cc-53017fe68d15.jpeg",
+        "image_large_url": "image_large/image_large_33fe782b-641b-48be-91cc-53017fe68d15.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Melodic Techno with driving four-on-the-floor kick, rolling offbeat bass, and arpeggiated synths that bloom over a steady pulse; verse rides tight muted drums and a glassy motif, pre-chorus strips to kick, pulse, and rising filter sweeps, chorus opens with wide supersaw chords and a chantable vocal hook. Layered female vocal doubles, airy octave harmonies, delay throws on the title phrase, reverse swells into each drop, crisp sidechain pumps, and a bright cinematic mix with club pressure., techno",
+          "prompt": "[Verse 1]\\n朝の商店街\\nレンズ越しの海\\nかけた瞬間\\n世界が近い\\n\\n信号待ちでも\\n未来をのぞく\\nあなたの目元に\\n光が宿る\\n\\n[Pre-Chorus]\\nねえ、もっと見せて\\nまだ知らない景色\\n輪郭がほどけて\\n心まで揺れる\\n\\n[Chorus]\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\nまばたきの先で\\n夢が重なる\\n\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\nこの手の中まで\\n明日が来る\\n\\n[Verse 2]\\n駅前の風に\\n透明な地図\\n曲がり角ごとに\\n物語がある\\n\\n君が笑うたび\\n街がきらめく\\n見慣れた通りも\\n少し違って見える\\n\\n[Pre-Chorus]\\nねえ、もっと寄って\\nその先を見たい\\n静かな鼓動が\\n合図みたいに鳴る\\n\\n[Chorus]\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\nまばたきの先で\\n夢が重なる\\n\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\nこの手の中まで\\n明日が来る\\n\\n[Bridge]\\n夜のアーケード\\n星みたいに滲む\\nひとつの視線が\\n街を変えていく\\n\\n[Chorus]\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\nまばたきの先で\\n夢が重なる\\n\\nARメガネのまちサバエ\\nARメガネのまちサバエ\\nこの手の中まで\\n明日が来る",
+          "gpt_description_prompt": "ARメガネのまちサバエ,Melodic Techno",
+          "type": "gen",
+          "duration": 246.48,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "task": "",
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-26T09:12:08.005Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "techno, melodic techno, dance/electronic (four-on-the-floor)",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 16,
+      "created_at": "2026-06-26T09:53:55.675Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "サバエのARメガネ",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "5fec5821-45ef-4aef-8263-588359764a2e",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/5fec5821-45ef-4aef-8263-588359764a2e.mp3",
+        "image_url": "image/image_5fec5821-45ef-4aef-8263-588359764a2e.jpeg",
+        "image_large_url": "image_large/image_large_5fec5821-45ef-4aef-8263-588359764a2e.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Downtempo electronic with a slow half-time pulse, soft syncopated kick, muted sub-bass, and glassy synth arpeggios; verse stays sparse with brushed percussion and intimate close-mic vocal, pre-chorus opens with filtered chords and reverse swells, chorus lands wider with stacked harmonies and a short chantable hook. Add subtle screen-click FX, airy risers, and shimmer delays on the title phrase. Mix is clean, modern, and spacious., downtempo",
+          "prompt": "[Verse 1]\\n朝の駅前\\nレンズ越しに\\nいつもの道が\\n少しだけ違う\\n\\n曲がる角に\\n青い案内\\n君の足あと\\n光って見えた\\n\\n[Pre-Chorus]\\n手を伸ばせば\\n触れそうで\\n遠い景色が\\n近づいてくる\\n\\n[Chorus]\\nサバエのARメガネ\\n世界がひらく\\nサバエのARメガネ\\n名前を呼ぶよ\\n(サバエのARメガネ)\\n(世界がひらく)\\n\\n[Verse 2]\\n商店街の\\nショーウィンドウ\\n夕方の色に\\nやわらかく染まる\\n\\n小さなサイン\\n君だけ見える\\n秘密の地図を\\n胸にしまった\\n\\n[Pre-Chorus]\\n迷うたびに\\n重なるよ\\n見えない線が\\n道をつくる\\n\\n[Chorus]\\nサバエのARメガネ\\n世界がひらく\\nサバエのARメガネ\\n名前を呼ぶよ\\n(サバエのARメガネ)\\n(世界がひらく)\\n\\n[Bridge]\\nまぶたの奥で\\n未来が鳴る\\nすぐそばにある\\nまだ知らない街\\n\\n[Final Chorus]\\nサバエのARメガネ\\n世界がひらく\\nサバエのARメガネ\\n名前を呼ぶよ\\nサバエのARメガネ\\n君へつながる\\n(サバエのARメガネ)\\n(君へつながる)",
+          "gpt_description_prompt": "ARメガネのまちサバエ,Downtempo",
+          "type": "gen",
+          "duration": 241.92,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "task": "",
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-26T09:12:22.863Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "downtempo, electronic, minimalist electronic",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 17,
+      "created_at": "2026-06-26T09:53:55.675Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "サバエのARメガネ",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "08026e7b-f3d0-4238-b18c-70abdf7cd430",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/08026e7b-f3d0-4238-b18c-70abdf7cd430.mp3",
+        "image_url": "image/image_08026e7b-f3d0-4238-b18c-70abdf7cd430.jpeg",
+        "image_large_url": "image_large/image_large_08026e7b-f3d0-4238-b18c-70abdf7cd430.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Downtempo electronic with a slow half-time pulse, soft syncopated kick, muted sub-bass, and glassy synth arpeggios; verse stays sparse with brushed percussion and intimate close-mic vocal, pre-chorus opens with filtered chords and reverse swells, chorus lands wider with stacked harmonies and a short chantable hook. Add subtle screen-click FX, airy risers, and shimmer delays on the title phrase. Mix is clean, modern, and spacious., downtempo",
+          "prompt": "[Verse 1]\\n朝の駅前\\nレンズ越しに\\nいつもの道が\\n少しだけ違う\\n\\n曲がる角に\\n青い案内\\n君の足あと\\n光って見えた\\n\\n[Pre-Chorus]\\n手を伸ばせば\\n触れそうで\\n遠い景色が\\n近づいてくる\\n\\n[Chorus]\\nサバエのARメガネ\\n世界がひらく\\nサバエのARメガネ\\n名前を呼ぶよ\\n(サバエのARメガネ)\\n(世界がひらく)\\n\\n[Verse 2]\\n商店街の\\nショーウィンドウ\\n夕方の色に\\nやわらかく染まる\\n\\n小さなサイン\\n君だけ見える\\n秘密の地図を\\n胸にしまった\\n\\n[Pre-Chorus]\\n迷うたびに\\n重なるよ\\n見えない線が\\n道をつくる\\n\\n[Chorus]\\nサバエのARメガネ\\n世界がひらく\\nサバエのARメガネ\\n名前を呼ぶよ\\n(サバエのARメガネ)\\n(世界がひらく)\\n\\n[Bridge]\\nまぶたの奥で\\n未来が鳴る\\nすぐそばにある\\nまだ知らない街\\n\\n[Final Chorus]\\nサバエのARメガネ\\n世界がひらく\\nサバエのARメガネ\\n名前を呼ぶよ\\nサバエのARメガネ\\n君へつながる\\n(サバエのARメガネ)\\n(君へつながる)",
+          "gpt_description_prompt": "ARメガネのまちサバエ,Downtempo",
+          "type": "gen",
+          "duration": 231.76,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "task": "",
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-26T09:12:22.863Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "downtempo, electronic, minimalist electronic",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 18,
+      "created_at": "2026-06-26T09:53:55.675Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ARメガネのまちサバエ",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "bd4ab4b5-9662-4b0d-b797-790bbbd82aa6",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/bd4ab4b5-9662-4b0d-b797-790bbbd82aa6.mp3",
+        "image_url": "image/image_bd4ab4b5-9662-4b0d-b797-790bbbd82aa6.jpeg",
+        "image_large_url": "image_large/image_large_bd4ab4b5-9662-4b0d-b797-790bbbd82aa6.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Progressive House, mid-tempo 126 BPM with rolling four-on-the-floor, syncopated offbeat bass, and uplifting chord stabs; verse-like intro starts sparse with kick, hat, and a glassy AR-pluck motif, pre-build strips to filtered pads and rising arpeggios, then the drop opens wide with layered supersaw leads and punchy tom fills. Use delayed synth repeats, reverse swells, and scanline chirps between phrases. Glossy, wide, and club-bright with a clean modern mix., progressive house",
+          "prompt": "[Instrumental]",
+          "gpt_description_prompt": "ARメガネのまちサバエ,Progressive House",
+          "type": "gen",
+          "duration": 174.04,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "task": "",
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-26T09:15:03.924Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "Progressive house",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 19,
+      "created_at": "2026-06-26T09:53:55.675Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ARメガネのまちサバエ",
+        "play_count": 1,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "458a27a0-370b-45f9-8cc7-9ebcdb81db9c",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/458a27a0-370b-45f9-8cc7-9ebcdb81db9c.mp3",
+        "image_url": "image/image_458a27a0-370b-45f9-8cc7-9ebcdb81db9c.jpeg",
+        "image_large_url": "image_large/image_large_458a27a0-370b-45f9-8cc7-9ebcdb81db9c.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Progressive House, mid-tempo 126 BPM with rolling four-on-the-floor, syncopated offbeat bass, and uplifting chord stabs; verse-like intro starts sparse with kick, hat, and a glassy AR-pluck motif, pre-build strips to filtered pads and rising arpeggios, then the drop opens wide with layered supersaw leads and punchy tom fills. Use delayed synth repeats, reverse swells, and scanline chirps between phrases. Glossy, wide, and club-bright with a clean modern mix., progressive house",
+          "prompt": "[Instrumental]",
+          "gpt_description_prompt": "ARメガネのまちサバエ,Progressive House",
+          "type": "gen",
+          "duration": 184.68,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "task": "",
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-26T09:15:03.924Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "Progressive house",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 20,
+      "created_at": "2026-06-26T09:53:55.675Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "サバエのAR",
+        "play_count": 1,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "47095058-cd7b-4c66-9f19-00b3e063d8d1",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/47095058-cd7b-4c66-9f19-00b3e063d8d1.mp3",
+        "image_url": "image/image_47095058-cd7b-4c66-9f19-00b3e063d8d1.jpeg",
+        "image_large_url": "image_large/image_large_47095058-cd7b-4c66-9f19-00b3e063d8d1.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Afro House with a steady four-on-the-floor pulse, hand percussion shuffle, and warm syncopated bass; verse stays lean with dry vocal lines and sparse marimba hits, pre-chorus opens with rising shakers and layered chants, chorus lands with full conga groove and call-and-response doubles. Lead vocal is close-mic and earthy, with short delay throws on the hook and crowd-style ad-libs. Ear candy includes reversed shakers into the drop, a glassy chime between lines, and a brief breakdown with handclaps. Mix is bright, percussive, and club-ready with a sunlit low end.",
+          "prompt": "[Verse 1]\\n駅前の風\\nめがね越しに揺れる\\nサバエの朝は\\n輪郭がくっきり\\n\\n商店街の角\\nすれ違うあの目線\\n見逃さないよ\\n今日も近くで\\n\\nARメガネで\\n合図をひとつ\\n君の名前まで\\nすぐに届くよ\\n\\n[Pre-Chorus]\\n画面の向こうじゃ\\n足りないでしょ\\nこの距離ごと\\n今つなげよう\\n\\n指先じゃなく\\nまなざしで\\n重なる気持ち\\nほどけないで\\n\\n[Chorus]\\nARメガネのまちサバエ\\n見える、つながる、サバエ\\nARメガネのまちサバエ\\n君とならもっと近い\\n\\nARメガネのまちサバエ\\n朝も夜もサバエ\\nARメガネのまちサバエ\\nこの街で踊るよ\\n\\n[Verse 2]\\nコンビニの前\\n待ち合わせの合図\\n小さな文字も\\nちゃんと読める\\n\\n曲がり角では\\n遠くの景色も\\n手を伸ばせば\\n触れそうになる\\n\\n君の笑顔が\\n道しるべみたい\\nひとりの街も\\nふたりで変わる\\n\\n[Pre-Chorus]\\n昨日までより\\n自由になれる\\n秘密みたいに\\n光る毎日\\n\\n見上げた先に\\n答えがある\\nこの街ごと\\n好きになりそう\\n\\n[Chorus]\\nARメガネのまちサバエ\\n見える、つながる、サバエ\\nARメガネのまちサバエ\\n君とならもっと近い\\n\\nARメガネのまちサバエ\\n朝も夜もサバエ\\nARメガネのまちサバエ\\nこの街で踊るよ\\n\\n[Bridge]\\n古い看板\\n新しい未来\\n重ねた瞬間\\n胸が鳴る\\n\\n遠回りでも\\nちゃんと見つける\\nサバエの明日を\\nふたりで描く\\n\\n[Final Chorus]\\nARメガネのまちサバエ\\n見える、つながる、サバエ\\nARメガネのまちサバエ\\n君とならもっと近い\\n\\nARメガネのまちサバエ\\n朝も夜もサバエ\\nARメガネのまちサバエ\\nこの街で踊るよ",
+          "gpt_description_prompt": "ARメガネのまちサバエ,Afro House",
+          "type": "gen",
+          "duration": 217.24,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "task": "",
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-26T09:17:13.538Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "afro house, dancehall, club-ready, percussion-driven",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 21,
+      "created_at": "2026-06-26T09:53:55.675Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "サバエのAR",
+        "play_count": 1,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "69fb5b6e-7554-4d29-b60b-bbbaedd593b7",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/69fb5b6e-7554-4d29-b60b-bbbaedd593b7.mp3",
+        "image_url": "image/image_69fb5b6e-7554-4d29-b60b-bbbaedd593b7.jpeg",
+        "image_large_url": "image_large/image_large_69fb5b6e-7554-4d29-b60b-bbbaedd593b7.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Afro House with a steady four-on-the-floor pulse, hand percussion shuffle, and warm syncopated bass; verse stays lean with dry vocal lines and sparse marimba hits, pre-chorus opens with rising shakers and layered chants, chorus lands with full conga groove and call-and-response doubles. Lead vocal is close-mic and earthy, with short delay throws on the hook and crowd-style ad-libs. Ear candy includes reversed shakers into the drop, a glassy chime between lines, and a brief breakdown with handclaps. Mix is bright, percussive, and club-ready with a sunlit low end.",
+          "prompt": "[Verse 1]\\n駅前の風\\nめがね越しに揺れる\\nサバエの朝は\\n輪郭がくっきり\\n\\n商店街の角\\nすれ違うあの目線\\n見逃さないよ\\n今日も近くで\\n\\nARメガネで\\n合図をひとつ\\n君の名前まで\\nすぐに届くよ\\n\\n[Pre-Chorus]\\n画面の向こうじゃ\\n足りないでしょ\\nこの距離ごと\\n今つなげよう\\n\\n指先じゃなく\\nまなざしで\\n重なる気持ち\\nほどけないで\\n\\n[Chorus]\\nARメガネのまちサバエ\\n見える、つながる、サバエ\\nARメガネのまちサバエ\\n君とならもっと近い\\n\\nARメガネのまちサバエ\\n朝も夜もサバエ\\nARメガネのまちサバエ\\nこの街で踊るよ\\n\\n[Verse 2]\\nコンビニの前\\n待ち合わせの合図\\n小さな文字も\\nちゃんと読める\\n\\n曲がり角では\\n遠くの景色も\\n手を伸ばせば\\n触れそうになる\\n\\n君の笑顔が\\n道しるべみたい\\nひとりの街も\\nふたりで変わる\\n\\n[Pre-Chorus]\\n昨日までより\\n自由になれる\\n秘密みたいに\\n光る毎日\\n\\n見上げた先に\\n答えがある\\nこの街ごと\\n好きになりそう\\n\\n[Chorus]\\nARメガネのまちサバエ\\n見える、つながる、サバエ\\nARメガネのまちサバエ\\n君とならもっと近い\\n\\nARメガネのまちサバエ\\n朝も夜もサバエ\\nARメガネのまちサバエ\\nこの街で踊るよ\\n\\n[Bridge]\\n古い看板\\n新しい未来\\n重ねた瞬間\\n胸が鳴る\\n\\n遠回りでも\\nちゃんと見つける\\nサバエの明日を\\nふたりで描く\\n\\n[Final Chorus]\\nARメガネのまちサバエ\\n見える、つながる、サバエ\\nARメガネのまちサバエ\\n君とならもっと近い\\n\\nARメガネのまちサバエ\\n朝も夜もサバエ\\nARメガネのまちサバエ\\nこの街で踊るよ",
+          "gpt_description_prompt": "ARメガネのまちサバエ,Afro House",
+          "type": "gen",
+          "duration": 226.6,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "task": "",
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-26T09:17:13.538Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "afro house, dancehall, club-ready, percussion-driven",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 22,
+      "created_at": "2026-06-26T09:53:55.675Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "AR in Sabae",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "dd67a17c-7fdf-4dc5-bbca-4e112e0d8fb4",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/dd67a17c-7fdf-4dc5-bbca-4e112e0d8fb4.mp3",
+        "image_url": "image/image_dd67a17c-7fdf-4dc5-bbca-4e112e0d8fb4.jpeg",
+        "image_large_url": "image_large/image_large_dd67a17c-7fdf-4dc5-bbca-4e112e0d8fb4.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Indie Dance, rhythmic bassline, polished electronic synths, upbeat tempo, clean production, futuristic vibe",
+          "prompt": "$5d",
+          "gpt_description_prompt": "ARメガネのまちサバエ,Indie Dance",
+          "type": "gen",
+          "duration": 125.36,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "task": "",
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-26T09:21:00.798Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "indie dance, electronic, synth-pop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 23,
+      "created_at": "2026-06-26T09:53:55.675Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ARメガネのまち",
+        "play_count": 1,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "da99d682-8823-4978-9b73-0c6e6fb0c9c8",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/da99d682-8823-4978-9b73-0c6e6fb0c9c8.mp3",
+        "image_url": "image/image_da99d682-8823-4978-9b73-0c6e6fb0c9c8.jpeg",
+        "image_large_url": "image_large/image_large_da99d682-8823-4978-9b73-0c6e6fb0c9c8.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Indie Dance with a steady four-on-the-floor pulse, springy bassline, off-kilter guitar chanks, and glittering synth plucks; verse stays lean with handclaps and dry vocal delivery, pre-chorus opens with filtered pads and rising hats, chorus lands wider with layered doubles and a chantable hook. Little reverse swells, bell hits between lines, bright punchy mix with club sheen and street-level warmth.",
+          "prompt": "[Verse 1]\\n駅前の風を切って\\n君は少し笑った\\nガラスに映る横顔\\n未来みたいに光った\\n\\nポケットの中の地図\\nまだ白紙のままで\\nでも今なら行ける気がする\\n遠回りでも\\n\\n[Pre-Chorus]\\nねえ、合図はもう見えてる\\nまばたきの先で\\n世界が少しずつ\\n輪郭を変える\\n\\n[Chorus]\\nARメガネのまちサバエ\\n見えないものまで見える\\nARメガネのまちサバエ\\n昨日より近くなる\\nARメガネのまちサバエ\\n君となら飛べる\\n(ARメガネのまちサバエ)\\n\\n[Verse 2]\\n商店街の角をまがって\\n知らない色に会う\\nいつもの景色の奥で\\n新しい声が鳴る\\n\\n手をのばせば届きそう\\n小さなサインが\\n胸の奥をノックしてる\\nここから始まる\\n\\n[Pre-Chorus]\\nねえ、合図はもう見えてる\\nまばたきの先で\\n眠ってた景色が\\n急に動き出す\\n\\n[Chorus]\\nARメガネのまちサバエ\\n見えないものまで見える\\nARメガネのまちサバエ\\n昨日より近くなる\\nARメガネのまちサバエ\\n君となら飛べる\\n(ARメガネのまちサバエ)\\n\\n[Bridge]\\n角を曲がれば\\nまだ知らない春\\n君の名前を呼ぶたび\\n街は少しずつ変わる\\n\\n[Final Chorus]\\nARメガネのまちサバエ\\n見えないものまで見える\\nARメガネのまちサバエ\\n昨日より近くなる\\nARメガネのまちサバエ\\n君となら飛べる\\n(ARメガネのまちサバエ)",
+          "gpt_description_prompt": "ARメガネのまちサバエ,Indie Dance",
+          "type": "gen",
+          "duration": 210,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "task": "",
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-26T09:21:00.798Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "indie dance, indie pop, dance-pop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 24,
+      "created_at": "2026-06-26T09:53:55.675Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "サバエのARメガネ",
+        "play_count": 1,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "d73e84af-50e4-4323-8c30-c09dfdb973f2",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/d73e84af-50e4-4323-8c30-c09dfdb973f2.mp3",
+        "image_url": "image/image_d73e84af-50e4-4323-8c30-c09dfdb973f2.jpeg",
+        "image_large_url": "image_large/image_large_d73e84af-50e4-4323-8c30-c09dfdb973f2.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Dub techno with deep sub pulses and swung off-beat chords, a steady four-on-the-floor foundation, and long delay tails that bloom across the bar; verse-like sections stay skeletal with filtered kicks and a hollow rim pattern, then the arrangement opens with thicker chords and a wider bass wash, finally stripping back to misty echoes in the close. Breathy vocal-chop textures, tape-echo throws, reversed swells, and soft vinyl crackle transitions. Dark, spacious, and hypnotic, with a glossy low-end and fogged-out mids., dub techno",
+          "prompt": "[Instrumental]",
+          "gpt_description_prompt": "ARメガネのまちサバエ,Dub Techno",
+          "type": "gen",
+          "duration": 237.6,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "task": "",
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-26T09:21:19.799Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "dub techno, dark hypnotic electronic, dub techno (deep sub, dub effects)",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 25,
+      "created_at": "2026-06-26T09:53:55.675Z"
+    }
+  ],
+  "image_url": "https://cdn2.suno.ai/image_df979b9a-466a-4c80-8f04-181bc5622ddf.jpeg",
+  "num_total_results": 26,
+  "current_page": 1,
+  "is_owned": false,
+  "is_trashed": false,
+  "is_public": true,
+  "is_hidden": false,
+  "user_display_name": "Taisuke Fukuno",
+  "user_handle": "taisukefukuno858",
+  "user_avatar_image_url": "https://cdn1.suno.ai/sAura3.jpg",
+  "user_is_verified": false,
+  "description": "",
+  "reaction": "",
+  "upvote_count": 0,
+  "dislike_count": 0,
+  "flag_count": 0,
+  "skip_count": 0,
+  "play_count": 0,
+  "song_count": 0,
+  "total_duration": 5420.44,
+  "is_discover_playlist": false,
+  "clipIds": [
+    "df979b9a-466a-4c80-8f04-181bc5622ddf",
+    "bbb470e5-89f9-43a5-b58f-7ee2fc721903",
+    "4dc334c5-2601-4505-988f-324b7213fc63",
+    "0ff6799d-a788-4399-892e-c98db6143ebc",
+    "d4849577-d2cf-47fa-a8ff-74c2fd6c3cf6",
+    "eb85aa17-a737-49dc-864f-bc236fb15f61",
+    "f18f9ff0-40d0-4de6-9d80-0f34f6185e17",
+    "2d332de0-3686-49b4-a97a-1d448bc52339",
+    "01d4c53f-75a0-4bce-a4ba-c247859bd975",
+    "9e2b8511-52db-4aaf-b037-8cfa9e363ed2",
+    "4db36c44-f43a-4962-b7de-e35e143fec7d",
+    "dbb06f50-c41c-43aa-8c5f-43cfa96a944e",
+    "be379353-679e-4b5d-ac2e-7cdc27b6168a",
+    "d8896a99-c2cd-4fc6-acf1-570a2fadff6f",
+    "91275f48-2569-403d-8b05-e7de7266c869",
+    "49b71bec-c812-4d85-8d36-d7c0e6f72616",
+    "33fe782b-641b-48be-91cc-53017fe68d15",
+    "5fec5821-45ef-4aef-8263-588359764a2e",
+    "08026e7b-f3d0-4238-b18c-70abdf7cd430",
+    "bd4ab4b5-9662-4b0d-b797-790bbbd82aa6",
+    "458a27a0-370b-45f9-8cc7-9ebcdb81db9c",
+    "47095058-cd7b-4c66-9f19-00b3e063d8d1",
+    "69fb5b6e-7554-4d29-b60b-bbbaedd593b7",
+    "dd67a17c-7fdf-4dc5-bbca-4e112e0d8fb4",
+    "da99d682-8823-4978-9b73-0c6e6fb0c9c8",
+    "d73e84af-50e4-4323-8c30-c09dfdb973f2"
+  ]
+}
